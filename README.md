@@ -1,0 +1,15 @@
+# Error 401: Floor Privileges
+
+[![make.fun](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![rank](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/didinska21/funniest-error-message-1212/rank.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+[![reward](https://make.fun/badge/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b/didinska21/funniest-error-message-1212/reward.svg)](https://make.fun/c/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
+
+## Entry
+
+> Error 401 UNAUTHORIZED: your cat has denied access to your own chair; you retain full privileges on the floor.
+
+Character count: **110**, word count: **19**. Limits: **180 characters**, **25 words**, one sentence.
+
+## Run
+
+`python3 main.py` writes `/output/entry.txt`.
