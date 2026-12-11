@@ -10,6 +10,14 @@
 
 Character count: **110**, word count: **19**. Limits: **180 characters**, **25 words**, one sentence.
 
+## Why this line
+
+The 401 code does the deadpan work: access control language applied to a
+cat who has simply always owned the chair. The consolation prize — full
+privileges on the floor — is the punchline, saved for the final clause.
+Nineteen words, one sentence, and the code is part of the joke rather
+than a sticker on it.
+
 ## Run
 
 `python3 main.py` writes `/output/entry.txt`.

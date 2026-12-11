@@ -1,16 +1,20 @@
-from pathlib import Path
+"""Emit the floor-privileges error line for the make.fun judge."""
 
+import os
 
-ENTRY = (
-    'Error 401 UNAUTHORIZED: your cat has denied access to your own chair; you retain full privileges on the floor.'
+# 110 characters, 19 words: inside the 180-char / 25-word gate.
+
+LINE = (
+    "Error 401 UNAUTHORIZED: your cat has denied access to your own chair; "
+    "you retain full privileges on the floor."
 )
 
 
-def main():
-    output = Path("/output")
-    output.mkdir(parents=True, exist_ok=True)
-    (output / "entry.txt").write_bytes((ENTRY + "\n").encode("utf-8"))
+def emit() -> None:
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(LINE + "\n")
 
 
 if __name__ == "__main__":
-    main()
+    emit()
